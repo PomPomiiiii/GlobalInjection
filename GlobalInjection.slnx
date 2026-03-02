@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GlobalInjection/GlobalInjection.Client/GlobalInjection.Client.csproj" />
+  <Project Path="GlobalInjection/GlobalInjection/GlobalInjection.csproj" />
+</Solution>
